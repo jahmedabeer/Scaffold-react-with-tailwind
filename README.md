@@ -1,5 +1,5 @@
 # React + Tailwind using vite
 
-- command: npm init
+- command: `npm install` to install the packages
 
 
